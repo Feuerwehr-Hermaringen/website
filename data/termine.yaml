@@ -1,17 +1,21 @@
 termine:
+  - kategorie: Versammlung
+    datum: 2026-12-01
+    titel: Übungsleiter Besprechung
+    uhrzeit: 19:00 Uhr
+    ort: Feuerwehrhaus Hermaringen
+  - kategorie: Sonstiges
+    datum: 2026-12-06
+    titel: Weißwurstfrühstück
+    uhrzeit: 10:00Uhr
+    ort: Feuerwehrhaus Hermaringen
+  - kategorie: Versammlung
+    datum: 2026-12-29
+    titel: Ausschusssitzung
+    uhrzeit: 19:00 Uhr
+    ort: Feuerwehrhaus Hermaringen
   - kategorie: Übung
-    titel: Übungsdienst
-    datum: 2026-10-27
-    uhrzeit: 20 Uhr
-    ort: Feuerwehrhaus
-    beschreibung: Besprechung Hauptübung
-  - kategorie: Übung
-    titel: Hauptübung
-    datum: 2026-10-31
-    uhrzeit: 13:30 Uhr
-    ort: Johanniter Seniorenheim
-  - kategorie: Übung
-    titel: Belastungsübung
-    datum: 2026-11-17
-    uhrzeit: 18:30 Uhr
-    ort: Atemschutzstrecke Heidenheim
+    titel: Übung Einsatzabteilung
+    datum: 2026-12-30
+    uhrzeit: 16:00 Uhr
+    ort: Feuerwehrhaus Hermaringen
