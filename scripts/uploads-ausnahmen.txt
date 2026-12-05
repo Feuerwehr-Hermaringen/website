@@ -1,0 +1,10 @@
+# Dateien in static/uploads, die NIE automatisch gelöscht werden, auch wenn nichts auf sie verweist.
+# Ein Muster pro Zeile, Pfad relativ zu static/uploads, * ist Platzhalter. Zeilen mit # sind Kommentare.
+# Beispiele: logo-*.png   oder   einsaetze/2026-02-04-einsatz-03-26-gg-6/*
+
+# Hochaufgelöste Fassungen (1350x1800) von Fotos, die auf der Website kleiner (900x1200) gezeigt werden.
+# Bewusst aufgehoben, z. B. für Druck oder Chronik.
+einsaetze/2026-06-29-einsatz-20-16-th-1-kleineinsatz/bild-02 2.jpg
+einsaetze/2026-02-04-einsatz-03-26-gg-6/bild-13 2.jpg
+einsaetze/2026-02-04-einsatz-03-26-gg-6/bild-14 2.jpg
+einsaetze/2025-12-17-einsatz-30-25-br-4-brand-ausserhalb-gebaeude/bild-03 2.jpg

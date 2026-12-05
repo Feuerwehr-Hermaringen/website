@@ -96,6 +96,27 @@ Decap CMS, für diese Größe kostenlos. Details in `CLAUDE.md`.
   zurücksetzen, neu deployen.
 - Empfehlung: gelegentlich einen Klon des Repos außerhalb von GitHub sichern.
 
+## Upload-Ordner aufräumen (von Hand)
+
+Beim Löschen eines Eintrags im Redaktionssystem bleiben dessen Bilder in
+`static/uploads` liegen – und damit auch öffentlich unter ihrer Adresse abrufbar.
+`scripts/uploads-aufraeumen.py` findet Dateien, auf die nichts mehr verweist.
+Es läuft bewusst **nicht automatisch**, sondern wird bei Bedarf gestartet,
+zum Beispiel nachdem ein Bericht mit Fotos gelöscht wurde.
+
+- Bericht ohne Löschen (Trockenlauf): `python3 scripts/uploads-aufraeumen.py`
+- Wirklich löschen: `python3 scripts/uploads-aufraeumen.py --anwenden`, danach
+  die Änderung wie üblich committen und pushen.
+- Angefasst wird **ausschließlich** `static/uploads`.
+- Dateien, die jünger als 14 Tage sind (gerechnet ab dem ersten Einchecken),
+  bleiben geschützt – ebenso alles in `scripts/uploads-ausnahmen.txt`.
+- Mehr als 30 Löschungen auf einmal brechen den Lauf ab (Schutz vor Fehlern).
+- Jede Löschung steht in `scripts/uploads-bereinigung-protokoll.log`; über die
+  Git-Historie ist jede Datei wiederherstellbar.
+- Grenze: Gelöschte Fotos bleiben in der (öffentlichen) Git-Historie auf GitHub
+  einsehbar. Das Löschen entfernt sie von der Website, nicht aus der Historie.
+- Die Löschung löst, wie jede Änderung an `main`, einen neuen Netlify-Build aus.
+
 ## Sicherheit
 
 - Sicherheits-Header für alle Seiten in `netlify.toml`

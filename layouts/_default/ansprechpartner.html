@@ -8,7 +8,8 @@
 
 <section class="band band--creme">
   <div class="inhalt-breite">
-    {{- $personen := sort (index hugo.Data.personen "personen") "reihenfolge" }}
+    {{- /* "default slice": eine leere oder fehlende personen.yaml darf den ganzen Build nicht abbrechen. */ -}}
+    {{- $personen := sort (index hugo.Data.personen "personen" | default slice) "reihenfolge" }}
     <ul class="personen">
       {{- range $personen }}
       <li class="person">
